@@ -1,0 +1,10 @@
+# Adding below files will prevent from being pushed to the repo:
+# secrets, local env files, cached junk & notebook checkpoints
+
+__pycache__/
+*.pyc
+.env
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+.pytest_cache/
