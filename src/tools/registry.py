@@ -72,5 +72,5 @@ AVAILABLE_FUNCTIONS = {
     "get_server_health": get_server_health,
     "fetch_recent_logs": fetch_recent_logs,
     "restart_service": restart_service,
-    "escalate_to_engineer": escalate_to_engineer
+    "escalate_to_engineer": escalate_to_engineer,
 }
